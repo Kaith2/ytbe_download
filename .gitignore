@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+
+# Downloaded videos
+downloads/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
